@@ -1,0 +1,10 @@
+{
+  "name": "web3-chat",
+  "version": "1.0.0",
+  "description": "Waku CLI Chat",
+  "main": "index.mjs",
+  "type": "module",
+  "dependencies": {
+    "@waku/sdk": "^0.0.30"
+  }
+}
